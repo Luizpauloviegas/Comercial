@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Faturamento</title>
+<style>
+  body { margin:0; padding:0; }
+</style>
+</head>
+<body>
+<script>
+  var hora = new Date().getHours();
+  var link;
+  if (hora < 12) {
+    link = 'https://app.powerbi.com/view?r=eyJrIjoiNzc4NTlmOWEtMWFkMy00MDliLWFiMWMtNzFkOThmYjFhZDBmIiwidCI6IjU5ZGYzYTBhLWI3ZGItNDQ0ZC1hZDE3LTNiNDQ5ZWRmMTRkYyJ9';
+  } else if (hora < 18) {
+    link = 'https://app.powerbi.com/view?r=eyJrIjoiOGJiNTQzN2ItYWU2ZC00MDRjLWE4MzQtNWI0NGMyZDk5OWUwIiwidCI6IjU5ZGYzYTBhLWI3ZGItNDQ0ZC1hZDE3LTNiNDQ5ZWRmMTRkYyJ9';
+  } else {
+    link = 'https://app.powerbi.com/view?r=eyJrIjoiMjUxODZhZWEtMTBhNC00MzNkLTkyZmUtYzA5ODRkZmJhZjcxIiwidCI6IjU5ZGYzYTBhLWI3ZGItNDQ0ZC1hZDE3LTNiNDQ5ZWRmMTRkYyJ9';
+  }
+  document.write('<iframe title="Faturamento" width="600" height="900" src="' + link + '" frameborder="0" allowfullscreen="true"></iframe>');
+</script>
+</body>
+</html>
